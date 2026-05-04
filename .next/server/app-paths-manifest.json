@@ -1,0 +1,14 @@
+{
+  "/api/mexc/load-env-credentials/route": "app/api/mexc/load-env-credentials/route.js",
+  "/api/transactions/stats/route": "app/api/transactions/stats/route.js",
+  "/api/mexc/positions/route": "app/api/mexc/positions/route.js",
+  "/api/transactions/daily-pnl/route": "app/api/transactions/daily-pnl/route.js",
+  "/api/targets/monthly/load-env-target/route": "app/api/targets/monthly/load-env-target/route.js",
+  "/api/transactions/balance-curve/route": "app/api/transactions/balance-curve/route.js",
+  "/api/targets/monthly/progress/route": "app/api/targets/monthly/progress/route.js",
+  "/api/mexc/store-credentials/route": "app/api/mexc/store-credentials/route.js",
+  "/api/mexc/account-balance/route": "app/api/mexc/account-balance/route.js",
+  "/api/mexc/trades/route": "app/api/mexc/trades/route.js",
+  "/api/transactions/save/route": "app/api/transactions/save/route.js",
+  "/page": "app/page.js"
+}
